@@ -1,0 +1,11 @@
+Naive Bayes Accuracy: 0.933
+
+                    precision    recall  f1-score   support
+
+rec.sport.baseball      0.891     0.990     0.938       199
+         sci.space      0.962     0.904     0.932       198
+talk.politics.misc      0.959     0.897     0.927       155
+
+          accuracy                          0.933       552
+         macro avg      0.937     0.930     0.932       552
+      weighted avg      0.936     0.933     0.933       552
