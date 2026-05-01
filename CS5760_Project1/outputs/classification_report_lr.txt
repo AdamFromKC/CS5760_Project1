@@ -1,0 +1,11 @@
+Logistic Regression Accuracy: 0.928
+
+                    precision    recall  f1-score   support
+
+rec.sport.baseball      0.950     0.950     0.950       199
+         sci.space      0.899     0.939     0.919       198
+talk.politics.misc      0.938     0.884     0.910       155
+
+          accuracy                          0.928       552
+         macro avg      0.929     0.924     0.926       552
+      weighted avg      0.928     0.928     0.927       552
