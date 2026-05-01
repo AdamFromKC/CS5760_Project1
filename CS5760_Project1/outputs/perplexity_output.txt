@@ -1,3 +1,0 @@
-Total test tokens: 7
-Log probability: -17.036268
-Final perplexity: 17.105123

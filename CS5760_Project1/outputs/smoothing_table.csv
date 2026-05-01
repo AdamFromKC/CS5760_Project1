@@ -1,6 +1,0 @@
-N-gram,Count,Unsmoothed P,Smoothed P
-the team,3,0.272727,0.100000
-the game,2,0.181818,0.075000
-team practiced,1,0.333333,0.062500
-quarterback completed,1,1.000000,0.066667
-coach scored,0,0.000000,0.033333
